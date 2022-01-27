@@ -1,1 +1,1 @@
-Welcome to the MMOBuffs wiki!
+**[Visit the wiki here.](https://mmobuffs.ehhthan.com/)**
