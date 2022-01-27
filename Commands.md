@@ -1,9 +1,0 @@
-| Command  | Description | Permission |
-| ------------- | ------------- | ------------- |
-| /mmobuffs reload | Reload the plugin.  | mmobuffs.reload |
-| /buff give \<player\> \<effect\> \<duration\> \<[[modifier \| Modifiers]]\> \<stacks\> | Give an effect to a player. | mmobuffs.give |
-| /buff permanent \<player\> \<effect\> \<[[modifier \| Modifiers]]\> \<stacks\> | Give a permanent effect to a player. | mmobuffs.permanent |
-| /buff clear \<player\> \<effect\|all\|permanent\> | Remove a single effect, all non permanent effects, or every effect from a player. | mmobuffs.clear |
-| /buff time \<player\> \<effect\> <set\|add\|subtract\|multiply\|divide> \<duration\> | Alter the duration of an effect. | mmobuffs.time |
-| /buff list [player] | List the current effects on a player. | mmobuffs.list |
-
